@@ -1,0 +1,312 @@
+.memberships-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-top: 24px;
+}
+
+.memberships-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.memberships-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.add-membership-btn {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid #1f7075;
+  background: #ffffff;
+  color: #1f7075;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.add-membership-btn:hover {
+  background: #1f7075;
+  color: #ffffff;
+}
+
+/* Cards row */
+.membership-cards-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* Card base */
+.membership-card {
+  flex: 1;
+  min-width: 260px;
+  max-width: 320px;
+  border-radius: 24px;
+  padding: 20px 20px 18px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Card themes */
+.membership-card--silver {
+  border: 1px solid #e2e8f0;
+  background: linear-gradient(180deg, #ffffff 0%, #f5f5f5 100%);
+}
+
+.membership-card--gold {
+  border: 1px solid #facc6b;
+  background: linear-gradient(180deg, #fffaf0 0%, #fef3c7 100%);
+}
+
+.membership-card--platinum {
+  border: 1px solid #7fd3da;
+  background: linear-gradient(180deg, #edfafe 0%, #e0f2fe 100%);
+}
+
+.membership-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.membership-card-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.membership-subtitle {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.membership-crown {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.membership-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.membership-price {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.membership-period {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.membership-features {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.membership-features li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.feature-check {
+  color: #16a34a;
+  font-size: 14px;
+}
+
+/* Choose button */
+.choose-plan-btn {
+  margin-top: auto;
+  width: 100%;
+  border-radius: 999px;
+  border: none;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.membership-card--gold .choose-plan-btn {
+  background: #eab308;
+  color: #111827;
+}
+
+.membership-card--platinum .choose-plan-btn {
+  background: #1f7075;
+}
+
+/* Modal overlay */
+.overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  z-index: 40;
+}
+
+/* Modal */
+.membership-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 640px;
+  max-width: 95vw;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+  z-index: 50;
+  padding: 20px 24px 16px;
+}
+
+.membership-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.membership-modal-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Reuse back-icon if not already defined */
+.back-icon-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: none;
+  background: #edf2f7;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Modal form */
+.membership-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.membership-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field-full {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  padding: 8px 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: #1f7075;
+  box-shadow: 0 0 0 1px rgba(31, 112, 117, 0.15);
+}
+
+/* Modal footer */
+.membership-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 4px;
+}
+
+/* Buttons (if not already in global CSS) */
+.btn-secondary {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  background: #eef2f7;
+  color: #475569;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: none;
+  background: #1f7075;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  filter: brightness(0.95);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .membership-cards-row {
+    flex-direction: column;
+  }
+
+  .membership-modal {
+    width: 95vw;
+  }
+
+  .membership-modal-grid {
+    grid-template-columns: 1fr;
+  }
+}

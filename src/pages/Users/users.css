@@ -1,0 +1,291 @@
+/* src/pages/users.css */
+
+.users-page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.users-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.users-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.users-header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-wrapper {
+  flex: 1;
+  max-width: 380px;
+  position: relative;
+}
+
+.search-wrapper input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-wrapper input:focus {
+  border-color: #1f7075;
+  box-shadow: 0 0 0 1px rgba(31, 112, 117, 0.2);
+}
+
+.add-user-btn {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid #1f7075;
+  background: #ffffff;
+  color: #1f7075;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.add-user-btn:hover {
+  background: #1f7075;
+  color: #ffffff;
+}
+
+/* Table card */
+.users-table-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 8px 0;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.05);
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.users-table th,
+.users-table td {
+  padding: 12px 20px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.users-table thead tr {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.users-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.users-table tbody tr:hover {
+  background: #eff4ff;
+}
+/* ===== Overlay for panel & modal ===== */
+.overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  z-index: 40;
+}
+
+/* ===== Right-side Add User panel ===== */
+
+.add-user-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 32vw;              /* ≈ 30% of screen */
+  min-width: 360px;
+  max-width: 480px;
+  background: #ffffff;
+  box-shadow: -8px 0 24px rgba(15, 23, 42, 0.15);
+  z-index: 50;
+
+  display: flex;
+  flex-direction: column;
+  padding: 24px 24px 20px;
+  border-radius: 24px 0 0 24px;
+}
+
+.add-user-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.add-user-panel-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.back-icon-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: none;
+  background: #edf2f7;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-user-form {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 120px);
+  overflow: hidden;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding-right: 4px;
+  padding-bottom: 12px; /* Optional small bottom padding */
+  overflow-y: auto;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field-full {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.form-field input,
+.form-field select {
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  padding: 8px 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  border-color: #1f7075;
+  box-shadow: 0 0 0 1px rgba(31, 112, 117, 0.15);
+}
+
+.add-user-panel-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Buttons reused in modal as well */
+.btn-secondary {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  background: #eef2f7;
+  color: #475569;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: none;
+  background: #1f7075;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  filter: brightness(0.95);
+}
+
+/* ===== Email Sent Successfully modal ===== */
+
+.email-success-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 380px;
+  max-width: 90vw;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 28px 24px 20px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+  z-index: 60;
+  text-align: center;
+}
+
+.email-success-modal h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.email-success-modal p {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 18px;
+}
+
+.email-illustration {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: none;
+  background: #eef2f7;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.modal-ok-btn {
+  margin-top: 4px;
+  width: 100%;
+}
+.add-user-panel-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-top: 1px solid #e2e8f0;
+  background: #ffffff; /* in case content scrolls underneath */
+}
