@@ -7,7 +7,6 @@ export function UserProvider({ children }) {
   const [token, setToken] = useState(null)
 
   const login = (payload) => {
-    // In real app, call API then set token + user
     setUser(payload.user)
     setToken(payload.token)
     localStorage.setItem('kw_user', JSON.stringify(payload.user))

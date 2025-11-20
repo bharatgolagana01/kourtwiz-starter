@@ -13,6 +13,8 @@ import Courts from './routes/Courts'
 import Profile from './routes/Profile'
 import CreatePlay from './routes/CreatePlay'
 import Coach from './routes/Coach'
+import TermsOfUse from './routes/TermsOfUse'
+import PrivacyPolicy from './routes/PrivacyPolicy'
 
 export default function App() {
   return (
@@ -20,6 +22,8 @@ export default function App() {
       <Route path="/" element={<Home />} />
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<Signup />} />
+      <Route path="/termsofuse" element={<TermsOfUse />} />
+      <Route path="/privacy-policy" element={<PrivacyPolicy />} />
 
       <Route path="/app" element={<PrivateRoute />}>
         {/* default tab */}
