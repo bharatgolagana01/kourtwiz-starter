@@ -15,8 +15,6 @@ export default function Home() {
   return (
     <Box>
       <Navbar />
-
-      {/* Hero */}
       <Container maxWidth="lg">
         <Box
           className="hero"
@@ -49,8 +47,6 @@ export default function Home() {
           </Box>
         </Box>
       </Container>
-
-      {/* Newsletter + Image split */}
       <Container
         maxWidth="lg"
         sx={{
@@ -104,7 +100,6 @@ export default function Home() {
         </Grid>
       </Container>
 
-      {/* App Section */}
       <Box
         sx={{
           mt: { xs: 8, md: 12 },
@@ -126,7 +121,6 @@ export default function Home() {
             }}
           >
             <Grid container spacing={4} alignItems="center">
-              {/* Phones */}
               <Grid
                 item
                 xs={12}
@@ -154,7 +148,6 @@ export default function Home() {
                 />
               </Grid>
 
-              {/* Text + badges */}
               <Grid item xs={12} md={6}>
                 <Typography
                   variant="h5"

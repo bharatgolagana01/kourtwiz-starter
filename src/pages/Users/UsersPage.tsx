@@ -233,7 +233,6 @@ export const UsersPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Right-side Add User panel */}
       {isAddOpen && (
         <>
           <div
@@ -328,8 +327,6 @@ export const UsersPage: React.FC = () => {
                     <option>Other</option>
                   </select>
                 </div>
-
-                {/* Zip Code */}
                 <div className="form-field">
                   <label>
                     Zip Code{" "}
@@ -349,7 +346,6 @@ export const UsersPage: React.FC = () => {
                   )}
                 </div>
 
-                {/* Address */}
                 <div className="form-field">
                   <label>Address</label>
                   <input
@@ -378,7 +374,6 @@ export const UsersPage: React.FC = () => {
         </>
       )}
 
-      {/* Email Sent Successfully modal */}
       {showEmailSent && (
         <div className="overlay-backdrop">
           <div className="email-success-modal">

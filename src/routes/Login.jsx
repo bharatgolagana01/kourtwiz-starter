@@ -14,8 +14,8 @@ export default function Login() {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    // login({ token: 'demo-token', user: { id: '1', name: 'Kourt Admin', email } })
-    // navigate(from, { replace: true })
+    login({ token: 'demo-token', user: { id: '1', name: 'Kourt Admin', email } })
+    navigate(from, { replace: true })
   }
 
   return (

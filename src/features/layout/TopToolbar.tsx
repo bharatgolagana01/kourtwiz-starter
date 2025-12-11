@@ -19,7 +19,6 @@ export const TopToolbar: React.FC = () => {
 
       <div className="top-toolbar-right">
         <div className="user-avatar">
-          {/* Replace with user image */}
           <span>BG</span>
         </div>
       </div>

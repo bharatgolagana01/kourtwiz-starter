@@ -1,0 +1,66 @@
+.signup-page--container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: transparent;
+
+  /* Court only */
+  background-image: url("../../assets/signup/signup_bottom_1.svg");
+  background-repeat: no-repeat;
+  background-position: bottom 0 center;
+  background-size: 100% auto; /* expand full width at bottom */
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+.signup-page--content {
+  position: relative;
+  z-index: 3; 
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 0;
+  height: 90%;
+  background: transparent;
+}
+
+/* Right player – on top of court */
+.signup-player {
+  position: absolute;
+  right: 0;
+  bottom: 110px; /* tweak to sit nicely on court */
+  width: 360px;  /* scale as needed */
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Left ball */
+.signup-ball {
+  position: absolute;
+  left: 140px;   /* tweak horizontally */
+  top: 50%;      /* tweak vertically */
+  transform: translateY(-50%);
+  width: 80px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Optional: simple responsiveness */
+@media (max-width: 960px) {
+  .signup-player {
+    width: 260px;
+    bottom: 90px;
+  }
+
+  .signup-ball {
+    left: 40px;
+    width: 60px;
+  }
+
+  .signup-page--content {
+    padding: 3rem 1rem;
+  }
+}

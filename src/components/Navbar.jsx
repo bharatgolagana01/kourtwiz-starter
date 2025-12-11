@@ -12,8 +12,8 @@ export default function Navbar() {
           <Box sx={{ flexGrow: 1 }} />
           <Button component={RouterLink} to="/" color="inherit">Home</Button>
           <Button component={RouterLink} to="/signup" color="inherit">Clubs</Button>
-          {/* <Button component={RouterLink} to="/pricing" color="inherit" disabled>Pricing</Button>
-          <Button component={RouterLink} to="/services" color="inherit" disabled>Services</Button> */}
+          <Button component={RouterLink} to="/pricing" color="inherit" disabled>Pricing</Button>
+          <Button component={RouterLink} to="/services" color="inherit" disabled>Services</Button>
           <Button variant="contained" component={RouterLink} to="/login">Login</Button>
         </Toolbar>
       </Container>

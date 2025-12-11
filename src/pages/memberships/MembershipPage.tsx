@@ -192,7 +192,6 @@ export const MembershipsPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Add Membership modal */}
       {isAddOpen && (
         <div className="overlay-backdrop">
           <div className="membership-modal">

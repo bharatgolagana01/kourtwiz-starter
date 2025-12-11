@@ -111,7 +111,6 @@ export default function Footer() {
         </Container>
       </footer>
 
-      {/* Dialog */}
       <Dialog
         open={Boolean(openDialog)}
         onClose={handleClose}
